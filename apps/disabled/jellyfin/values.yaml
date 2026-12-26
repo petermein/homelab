@@ -8,11 +8,11 @@ app-template:
         main:
           image:
             repository: docker.io/jellyfin/jellyfin
-            tag: 10.8.13
+            tag: 10.11.11
         transmission:
           image:
             repository: lscr.io/linuxserver/transmission
-            tag: 4.0.5
+            tag: 4.1.5
         prowlarr:
           image:
             repository: lscr.io/linuxserver/prowlarr
@@ -24,11 +24,11 @@ app-template:
         sonarr:
           image:
             repository: lscr.io/linuxserver/sonarr
-            tag: 4.0.2
+            tag: 4.0.20
         jellyseerr:
           image:
             repository: docker.io/fallenbagel/jellyseerr
-            tag: 1.7.0
+            tag: 1.9.2
   service:
     main:
       ports:
